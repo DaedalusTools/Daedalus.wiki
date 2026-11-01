@@ -1,4 +1,4 @@
-Open **Edit > Settings...**. The search box filters settings; clear it if a page seems to be missing.
+Open **Edit > Settings...** The search box filters settings; clear it if a page seems to be missing.
 
 ## Make it comfortable
 
@@ -20,7 +20,7 @@ If the path is right but assets are still missing, use Steam to verify Portal 2'
 
 ### An item won't place, rotate, or connect
 
-Check the status message first. Try another surface or clear the space around the item. Not every item supports every orientation, property, or connection.
+Check the status message in the console first. Try another surface or clear the space around the item. Not every item supports every orientation, property, or connection.
 
 ### The palette or settings list looks empty
 
@@ -28,7 +28,7 @@ Clear the search text. A search can hide entries even after you move to another 
 
 ### Which file should I keep?
 
-Keep the `.chamber.json` project so you can reopen and edit the chamber. Exported VMFs are separate files for mapping tools, not project backups. A VMF needs to be compiled before Portal 2 can play it.
+Keep the `.chamber.json` project so you can reopen and edit the chamber. Backwards compatibility for future releases is not guaranteed while the project is in beta. Exported VMFs are separate files for mapping tools, not project backups. A VMF needs to be compiled before Portal 2 can play it.
 
 ## Report a bug
 
