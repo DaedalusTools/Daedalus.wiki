@@ -7,9 +7,7 @@
 | Zoom | Mouse wheel |
 | Borderless fullscreen | F11 |
 
-The handles along the right edge also move the camera: the top corner pans, the bottom corner rotates, and the middle handle zooms. Hold the left mouse button and drag a handle.
-
-Left-dragging a chamber surface selects it rather than moving the camera.
+The handles along the right edge also move the camera: the top corner pans, the bottom corner rotates, and the middle handle zooms. Hold the left mouse button and drag a handle. These are the same controls as the original Puzzle Maker in Portal 2.
 
 ## Shape the room
 
@@ -18,8 +16,6 @@ Click a surface to select a tile, or drag across it to select an area. Drag the 
 Right-click a surface and toggle **Portalable** to change whether it accepts portals.
 
 Choose **Grid 128**, **Grid 64**, or **Grid 32** from the File menu. Smaller values let you make finer changes to the room. The **[** key selects a finer grid; **]** selects a coarser one. Items can still need more space than a single small grid cell.
-
-If a terrain edit stops early, check the status message. An item in the way can prevent the surface from moving farther.
 
 ## Place and change items
 
@@ -55,4 +51,4 @@ These are the defaults. Change them under **Edit > Settings... > Keyboard shortc
 | Finer / coarser grid | [ / ] |
 | Push / pull selected terrain | + / - |
 
-**Ctrl+P exports a VMF; it isn't a Play shortcut.**
+**Ctrl+P exports a VMF; it isn't a Play shortcut. Full map compile is coming soon.**
