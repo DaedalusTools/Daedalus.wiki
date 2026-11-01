@@ -34,4 +34,4 @@ Keep the `.chamber.json` project so you can reopen and edit the chamber. Backwar
 
 [Open an issue](https://github.com/DaedalusTools/Daedalus/issues) with your Daedalus version, Windows version, and the steps that caused the problem. Say what you expected and what happened instead. Include the exact error message and a screenshot when useful.
 
-For a problem with one chamber, attach a copy of the project if you're comfortable sharing it. Check screenshots and attachments for personal information before posting.
+For a problem with one chamber, attach a copy of the project if you're comfortable sharing it.
