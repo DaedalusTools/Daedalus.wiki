@@ -10,9 +10,8 @@ Daedalus is in beta. Keep copies of chambers you don't want to lose.
 
 ## Start here
 
-- [Getting started](Getting-started): installation and Portal 2 setup.
 - [Editing a chamber](Editing-a-chamber): camera controls, terrain, items, connections, and keyboard shortcuts.
-- [Settings and help](Settings-and-help): themes, sound, display options, and common problems.
+- [Settings](Settings): themes, sound, display options, and visual effects.
 
 [Downloads](https://github.com/DaedalusTools/Daedalus/releases) | [Report a bug](https://github.com/DaedalusTools/Daedalus/issues)
 
