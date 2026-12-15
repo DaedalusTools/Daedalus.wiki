@@ -10,4 +10,8 @@ The Windows setup installer can install the integration after it finds Portal 2.
 4. Create `<Portal 2>\portal2\addons\daedalus_portal2_path.txt` containing the full path to the portable package's `bin\daedalus.exe`.
 5. Restart Portal 2.
 
+**WARNING**: Daedalus' Portal 2 integration does not work in fullscreen mode; use borderless windowed instead. The integration also does not work with vulkan.
+
+***
+
 To use Daedalus without this integration, start it normally and set the Portal 2 folder under **Edit > Settings... > Game**.
