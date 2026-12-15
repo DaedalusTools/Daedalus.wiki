@@ -1,5 +1,3 @@
-# FAQ
-
 ### Does Daedalus need Portal 2?
 
 Yes. Daedalus can run in a standalone mode, but it reads game assets and compiler tools from an installed Portal 2 folder. Set that folder in **Edit > Settings... > Game**. The optional [Portal 2 integration](Portal-2-integration) allows Daedalus to be used from inside Portal 2.
