@@ -1,5 +1,3 @@
-# Keyboard shortcuts
-
 These are the default bindings. Change most of them under **Edit > Settings... > Keyboard shortcuts**. That page also lets you add alternate bindings or clear a binding. **F10** and **F11** are fixed. The antline editing modifier is configurable separately.
 
 ## Chamber editing
