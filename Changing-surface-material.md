@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/portalability.gif" alt="Edit portalability" width="100%">
     </td>
     <td valign="top">
@@ -18,7 +18,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/subdivide_merge.gif" alt="Subdivide and merge tiles" width="100%">
     </td>
     <td valign="top">

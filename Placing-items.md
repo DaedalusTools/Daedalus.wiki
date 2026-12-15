@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/place_item.gif" alt="Placing an item from the palette" width="100%">
     </td>
     <td valign="top">
@@ -18,7 +18,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/copy_item.gif" alt="Copy and paste an item" width="100%">
     </td>
     <td valign="top">
@@ -32,7 +32,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/delete_item.gif" alt="Delete an item" width="100%">
     </td>
     <td valign="top">

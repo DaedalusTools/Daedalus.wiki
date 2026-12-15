@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/camera_orbit.gif" alt="Camera Orbit" width="100%">
     </td>
     <td valign="top">
@@ -18,7 +18,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/camera_pan.gif" alt="Camera Pan" width="100%">
     </td>
     <td valign="top">
@@ -32,7 +32,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/camera_zoom.gif" alt="Camera Zoom" width="100%">
     </td>
     <td valign="top">

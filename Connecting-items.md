@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/connect_item.gif" alt="Connect an item" width="100%">
     </td>
     <td valign="top">
@@ -18,7 +18,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/connection_visibility.gif" alt="Change connection visibility" width="100%">
     </td>
     <td valign="top">
@@ -32,7 +32,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/remove_connection.gif" alt="Remove connection" width="100%">
     </td>
     <td valign="top">
@@ -46,7 +46,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/move_antline.gif" alt="Reposition antline" width="100%">
     </td>
     <td valign="top">

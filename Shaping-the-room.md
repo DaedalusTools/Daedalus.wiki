@@ -4,7 +4,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/select_surface.gif" alt="Selecting a surface" width="100%">
     </td>
     <td valign="top">
@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/select_volume.gif" alt="Selecting a volume" width="100%">
     </td>
     <td valign="top">
@@ -37,7 +37,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/extrude.gif" alt="Extrude terrain" width="100%">
     </td>
     <td valign="top">
@@ -51,7 +51,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/carve.gif" alt="Carve terrain" width="100%">
     </td>
     <td valign="top">
@@ -65,7 +65,7 @@
 
 <table>
 <tr>
-    <td width="250">
+    <td width="300">
     <img src="images/change_grid.gif" alt="Change grid size" width="100%">
     </td>
     <td valign="top">
