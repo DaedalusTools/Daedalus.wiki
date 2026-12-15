@@ -1,8 +1,7 @@
 [Home](Home)
 
-- [Getting started](Getting-started)
 - [Editing a chamber](Editing-a-chamber)
-- [Settings and help](Settings-and-help)
+- [Settings](Settings)
 
 [Downloads](https://github.com/DaedalusTools/Daedalus/releases)
 
