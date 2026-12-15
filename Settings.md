@@ -1,37 +1,55 @@
-Open **Edit > Settings...** The search box filters settings; clear it if a page seems to be missing.
+Open **Edit > Settings...** or press alt+s
 
-## Make it comfortable
+![Settings](images/settings.png)
 
-**Appearance > Color theme** includes Puzzle Maker, Dark, Ocean, Ember, and Forest. The three swatches show the viewport background, panel color, and accent, from left to right.
+## User Interface
 
-**Graphics** controls the windowed resolution and borderless fullscreen. Press **F11** to switch fullscreen on or off.
+![Color themes](images/themes.png)
 
-**Sound** lets you turn editor sounds off or adjust their volume. Changes take effect immediately.
+Color themes includes Puzzle Maker, Dark, Ocean, Ember, and Forest. The three swatches show the viewport background, panel color, and accent, from left to right. Custom themes can be added in `%LOCALAPPDATA%\Programs\Daedalus\themes`. Refer to the default themes as examples if you want to add your own.
 
-**Keyboard shortcuts** lets you change bindings, add alternatives, and remove ones you don't use. A key combination already assigned to another action can't be reused. F11 is fixed.
+Set the camera intertia to control how much the camera slides when moving.
 
-## Something isn't working
+## Keyboard shortcuts
 
-### Missing items, icons, or models
+Change bindings, add alternatives, and remove ones you don't use. A key combination already assigned to another action can't be reused. Some shortcuts are fixed. See [Keyboard Shortcuts](Keyboard-shortcuts).
 
-Check the Portal 2 path under **Game**. Select the installation folder, not one of its subfolders. Daedalus doesn't include the game's assets.
+## Graphics
 
-If the path is right but assets are still missing, use Steam to verify Portal 2's installed files. Include the editor's error message if you report the problem.
+Controls the windowed resolution and borderless fullscreen. Press **F11** to switch fullscreen on or off.
 
-### An item won't place, rotate, or connect
+Visual effects, such as ambient animations, can be enabled/disabled here as well.
 
-Check the status message in the console first. Try another surface or clear the space around the item. Not every item supports every orientation, property, or connection.
+## Sound
 
-### The palette or settings list looks empty
+Turn editor sounds off or adjust their volume. Changes take effect immediately.
 
-Clear the search text. A search can hide entries even after you move to another part of the window.
+## Game
 
-### Which file should I keep?
+Choose the Portal 2 installation folder with **Browse...**. Daedalus reads game assets from this folder; restart the editor after changing it.
 
-Keep the `.chamber.json` project so you can reopen and edit the chamber. Backwards compatibility for future releases is not guaranteed while the project is in beta. Exported VMFs are separate files for mapping tools, not project backups. A VMF needs to be compiled before Portal 2 can play it.
+**Launch after compile** asks Portal 2 to open a successful build. **Quality** switches between fast preview and full compile. Use **Import advanced settings JSON...** to load compiler paths and options for your installation. These compiler settings apply to the next build; co-op maps do not launch automatically.
 
-## Report a bug
+## Developer
 
-[Open an issue](https://github.com/DaedalusTools/Daedalus/issues) with your Daedalus version, Windows version, and the steps that caused the problem. Say what you expected and what happened instead. Include the exact error message and a screenshot when useful.
+**Show developer console** opens the output console (also toggled with **Ctrl+`**). Hidden messages are retained and shown when you open it. **Save compile diagnostics** keeps compiler diagnostic output for troubleshooting.
 
-For a problem with one chamber, attach a copy of the project if you're comfortable sharing it.
+**Enable camera demo mode** automatically orbits the camera and keeps the palette open. Use the orbit speed and size sliders to adjust the motion.
+
+## Project / Item options
+
+This page exposes the options provided by the active item package profile. Search for an option, select it, then edit its value or cycle through its choices. Click **Apply** to update the chamber, then save the project to keep the change. **Discard** drops unapplied edits. **Reroll variation** changes the project's variation; save the project to retain it.
+
+## Project / Item packages
+
+Toggle packages to show or hide their items in the palette. Hiding a package does not unload items already used in the chamber. Packages marked as missing required resources cannot be enabled until their resources are available.
+
+Use **Add resource path...** to add an additional folder for package resources, or select a listed path to remove it. Restart Daedalus after changing resource paths.
+
+## Discord
+
+Enable **Discord Rich Presence** to show the current map in Discord while you edit. Turn it off if you do not want to share that activity.
+
+## About
+
+See the installed Daedalus version and use **View on GitHub** to open the project's repository.
