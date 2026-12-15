@@ -1,5 +1,3 @@
-# Daedalus-specific features
-
 This page lists additions and changes compared with Portal 2's stock Puzzle Maker (PETI). It does not repeat common tools such as placing items, changing surface materials, or making connections.
 
 ## Editing enhancements
