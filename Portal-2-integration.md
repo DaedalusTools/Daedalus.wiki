@@ -1,5 +1,3 @@
-# Portal 2 integration
-
 Portal 2 integration is optional. Daedalus works as a standalone editor; install the integration only if you want to open and use Daedalus from Portal 2's Puzzle Maker.
 
 The Windows setup installer can install the integration after it finds Portal 2. Portable ZIP users must install it manually:
