@@ -1,4 +1,7 @@
-## Move the camera
+# Table of Contents
+- [Moving the camera](Moving-the-camera)
+
+## Moving the camera
 
 | Action | Control |
 | --- | --- |
